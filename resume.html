@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vandana Sanjeevula — Clinical Dietitian CV</title>
+  <meta
+    name="description"
+    content="Printable CV for Vandana Sanjeevula, Clinical Dietitian in Hyderabad (M.Sc. Nutrition & Dietetics 9.19 GPA, B.Sc. 8.28 GPA)."
+  />
+  <meta name="theme-color" content="#0f5c52" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #f3f6f4;
+      --paper: #ffffff;
+      --text: #182320;
+      --muted: #4b5d57;
+      --teal: #0f5c52;
+      --teal-soft: #e6f0ec;
+      --border: #dce5e1;
+      --serif: "Fraunces", Georgia, serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .toolbar {
+      max-width: 850px;
+      margin: 20px auto 0;
+      padding: 0 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font: inherit;
+      font-weight: 600;
+      font-size: 13.5px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+    }
+
+    .btn-primary {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #fff;
+    }
+
+    .sheet {
+      max-width: 850px;
+      margin: 16px auto 40px;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px 44px;
+      box-shadow: 0 10px 30px rgba(15, 42, 36, 0.06);
+    }
+
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--teal);
+      margin-bottom: 20px;
+    }
+
+    .cv-header h1 {
+      font-family: var(--serif);
+      font-size: 28px;
+      margin: 0 0 4px;
+      line-height: 1.15;
+    }
+
+    .cv-subtitle {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+
+    .cv-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      font-size: 12.8px;
+      color: var(--muted);
+    }
+
+    .cv-contact a {
+      color: var(--teal);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .cv-photo {
+      width: 88px;
+      height: 102px;
+      border-radius: 8px;
+      object-fit: cover;
+      object-position: center top;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      margin: 18px 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p { margin: 0 0 8px; color: var(--muted); }
+
+    .entry { margin-bottom: 12px; }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .entry-title { font-weight: 700; color: var(--text); font-size: 14px; }
+    .entry-date { font-size: 12.5px; font-weight: 600; color: var(--teal); }
+    .entry-org { font-weight: 600; color: var(--muted); font-size: 13px; margin-bottom: 4px; }
+
+    ul {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+
+    li { margin-bottom: 3px; }
+
+    .skills-rows {
+      display: grid;
+      gap: 5px;
+      font-size: 13.2px;
+      color: var(--muted);
+    }
+
+    .skills-rows strong { color: var(--text); }
+
+    @page {
+      size: A4;
+      margin: 14mm;
+    }
+
+    @media print {
+      body { background: #fff; font-size: 12.2px; }
+      .toolbar { display: none; }
+      .sheet {
+        margin: 0;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+        max-width: 100%;
+      }
+      a { color: var(--text); text-decoration: none; }
+    }
+
+    @media (max-width: 640px) {
+      .sheet { padding: 24px 20px; }
+      .cv-header { flex-direction: column-reverse; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="btn" href="index.html">← Back to Portfolio</a>
+    <button class="btn btn-primary" type="button" onclick="window.print()">
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <main class="sheet">
+    <header class="cv-header">
+      <div>
+        <h1>Vandana Sanjeevula</h1>
+        <div class="cv-subtitle">Clinical Dietitian · M.Sc. Nutrition &amp; Dietetics</div>
+        <div class="cv-contact">
+          <span>Hyderabad, Telangana, India</span>
+          <a href="mailto:vandana91331@gmail.com">vandana91331@gmail.com</a>
+          <a href="https://www.linkedin.com/in/vandana-sanjeevula-9a198242b/" target="_blank" rel="noopener noreferrer">
+            linkedin.com/in/vandana-sanjeevula-9a198242b
+          </a>
+          <a href="https://github.com/VandanaSanjeevula/CARE-HOSPITAL-INTERSHIP-WORK" target="_blank" rel="noopener noreferrer">
+            github.com/VandanaSanjeevula/CARE-HOSPITAL-INTERSHIP-WORK
+          </a>
+          <span>Languages: English, Telugu, Hindi</span>
+        </div>
+      </div>
+      <img class="cv-photo" src="assets/images/profile.jpg" alt="Vandana Sanjeevula" />
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        M.Sc. Nutrition and Dietetics postgraduate (<strong>9.19 GPA</strong>; B.Sc. Clinical Nutrition &amp; Dietetics, <strong>8.28 GPA</strong>)
+        with hospital dietetics internship training at <strong>CARE Hospitals, Banjara Hills</strong> and
+        <strong>Ankura Hospital for Women &amp; Children</strong>. Skilled in Subjective Global Assessment (SGA),
+        24-hour dietary recall evaluation, therapeutic diet planning,
+        medication–nutrient counselling, and multilingual patient education in English, Telugu, and Hindi.
+      </p>
+    </section>
+
+    <section>
+      <h2>Clinical Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Clinical Dietetics Intern</span>
+          <span class="entry-date">Apr 2025 – Jun 2025 (60 Days)</span>
+        </div>
+        <div class="entry-org">CARE Hospitals · Banjara Hills, Hyderabad (Department of Dietetics &amp; Nutrition)</div>
+        <ul>
+          <li>Completed supervised inpatient and outpatient rotations across cardiac surgery, pulmonology, nephrology, hepatology, and neurology/ICU units under Chief Dietitian &amp; HOD Mrs. G. Sushma Kumari (M.Sc., RD).</li>
+          <li>Evaluated patient status via SGA, anthropometry (IBW, BMI), laboratory profiles, and 24-hour dietary recalls; formulated 7-meal therapeutic plans aligned to individualized RDA energy and protein targets.</li>
+          <li>Managed drug–nutrient and condition-specific protocols including low/consistent Vitamin K counselling for Acitrom, CKD Stage 5 fluid/salt limits and potassium leaching, BCAA hepatic plans, and hybrid Ryles Tube (RT) bolus regimens.</li>
+          <li>Monitored hospital food service across 3 daily meal services, 25+ therapeutic diets, and discharge/OPD diet counselling.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Dietetics Intern</span>
+          <span class="entry-date">Jul 2024 – Oct 2024 (3 Months)</span>
+        </div>
+        <div class="entry-org">Ankura Hospital for Women &amp; Children · L.B. Nagar, Hyderabad</div>
+        <ul>
+          <li>Completed 3-month clinical dietetics training under Clinical Dietitian Mahevish Tabassum (M.Sc., RD) focusing on maternal, obstetric, women's, and pediatric nutrition workflows.</li>
+          <li>Assisted with inpatient diet screening, therapeutic meal coordination, and bilingual/trilingual caregiver diet education.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">M.Sc. in Nutrition and Dietetics</span>
+          <span class="entry-date">2024 – 2026 · CGPA: 9.19 / 10.0</span>
+        </div>
+        <div class="entry-org">Raja Bahadur Venkata Rama Reddy Women's College (Autonomous, Osmania University) · Hyderabad</div>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">B.Sc. in Clinical Nutrition and Dietetics</span>
+          <span class="entry-date">CGPA: 8.28 / 10.0</span>
+        </div>
+        <div class="entry-org">Undergraduate Clinical Nutrition &amp; Dietetics Program</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research &amp; Honors</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Best Oral / Poster Presentation Award — IMPNPR-2026</span>
+          <span class="entry-date">Feb 2026</span>
+        </div>
+        <div class="entry-org">First International Conference on Innovations in Medicinal Plants and Natural Products Research, Hyderabad</div>
+        <ul>
+          <li>M.Sc. Dissertation: <em>"Evaluation of Nutritional Potential and Value-Added Food Product Development of Trianthema decandra"</em> (guided by Dr. Rumila Sitaram).</li>
+          <li>Analyzed proximate, mineral, total phenolic, and DPPH antioxidant activity (81.08% inhibition) and developed 3 standardized functional food products (Masala Powder MP4, Chekkalu CH2, Paratha P3) validated with 30-panelist hedonic testing and 60-day shelf-life trials.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Core Clinical &amp; Technical Skills</h2>
+      <div class="skills-rows">
+        <div><strong>Assessment &amp; Screening:</strong> SGA, MUST, MST, NRS-2002, MNA, ABCD Framework, 24-Hour Dietary Recall, IBW/BMI, Lab Parameter Review</div>
+        <div><strong>Therapeutic Diets:</strong> Diabetic, Renal (Pre-Dialysis), Hepatic (BCAA), Low Vitamin K, Salt/Fluid Restricted, Clear/Full/Diabetic Liquid, Soft &amp; Bland, Maternal &amp; Pediatric</div>
+        <div><strong>Enteral Nutrition:</strong> Ryles Tube (NG) Bolus Feeds, Polymeric &amp; Peptide Formula Selection (Ensure Plus, Ensure Diabetes Care, Peptamen), Blenderized Kitchen Feeds, Aspiration &amp; Flushing Protocols</div>
+        <div><strong>Counselling &amp; Lab Methods:</strong> IPD Discharge &amp; OPD Counselling (English, Telugu, Hindi), Potassium Leaching, Food Exchanges, Proximate/Mineral Analysis, 9-Point Hedonic Evaluation</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
